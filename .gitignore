@@ -1,0 +1,112 @@
+# ==============================
+# 通用忽略规则
+# ==============================
+
+# 操作系统生成文件
+.DS_Store             # macOS 属性文件
+Thumbs.db             # Windows 缩略图缓存
+desktop.ini          # Windows 文件夹配置
+*.swp                # Vim 交换文件
+~$*                  # Office 临时文件
+
+# ==============================
+# 开发环境/编辑器
+# ==============================
+.idea/               # JetBrains IDE
+.vscode/             # VS Code 配置
+*.suo                # Visual Studio 用户选项
+*.user               # Visual Studio 用户文件
+*.sublime-workspace  # Sublime Text
+
+# ==============================
+# 语言/框架特定
+# ==============================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.venv/
+venv/
+env/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+
+# C/C++
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Ruby
+*.gem
+.bundle/
+.ruby-version
+
+# Go
+bin/
+pkg/
+
+# Rust
+/target/
+**/*.rs.bk
+
+# ==============================
+# 构建/依赖
+# ==============================
+dist/                # 打包输出目录
+build/               # 构建目录
+*.min.js             # 压缩后的JS
+*.min.css            # 压缩后的CSS
+
+# ==============================
+# 日志/调试
+# ==============================
+*.log                # 所有日志文件
+logs/                # 日志目录
+*.tmp                # 临时文件
+
+# ==============================
+# 测试文件
+# ==============================
+coverage/           # 测试覆盖率报告
+*.lcov              # LCOV 覆盖率数据
+
+# ==============================
+# 环境变量/敏感数据
+# ==============================
+.env                # 环境变量文件
+.env.local          # 本地环境变量
+.env.development
+.env.test
+.env.production
+secrets.json        # 敏感配置文件
+
+# ==============================
+# 其他
+# ==============================
+*.zip               # 压缩包
+*.tar.gz
+*.7z
+
+*.json
+*.xml
+__pycache__/*
+*.pkl
+*.tsv
+*.txt
